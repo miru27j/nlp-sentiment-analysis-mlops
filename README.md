@@ -1,2 +1,9 @@
-# nlp-sentiment-analysis-mlops
-Advanced NLP Sentiment Analysis project using Deep Learning, FastAPI, Docker, and MLOps concepts. Includes preprocessing, model training, API deployment, and monitoring-ready structure.
+# NLP Sentiment Analysis Project
+
+## Setup
+1. Install Docker
+2. Run: docker-compose up --build
+3. Open browser: http://localhost:8000/docs
+
+## API
+POST /predict → Get sentiment
